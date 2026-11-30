@@ -1,5 +1,12 @@
 [
   {
+    "title": "November Epic learning content: AI workflows, stylized MetaHumans, Mover, and more",
+    "link": "https://www.unrealengine.com/learning/november-epic-learning-content-ai-workflows-stylized-metahumans-mover-and-more",
+    "pubDate": "Mon, 30 Nov 2026 00:00:00 GMT",
+    "description": "Take a look at this month’s fresh batch of free Unreal Engine learning content! Sharpen your skills with tutorials covering AI workflows, stylized MetaHumans, parkour gameplay, MegaLights, and more.",
+    "source": "Unreal Engine"
+  },
+  {
     "title": "Release candidate: Godot 4.8 RC 1",
     "link": "https://godotengine.org/article/release-candidate-godot-4-8-rc-1/",
     "pubDate": "Fri, 27 Nov 2026 12:00:00 +0000",
@@ -95,13 +102,6 @@
     "link": "https://www.unrealengine.com/news/unreal-engine-innovation-heads-to-i-itsec-2026",
     "pubDate": "Wed, 04 Nov 2026 00:00:00 GMT",
     "description": "Don’t miss our Mesh Terrain demo, discussion on Unreal MCP and agnostic LLM integrations, AI co-developed applications, and much more as we head to I/ITSEC 2026 in Orlando on 30 November. Book your meeting with us today.",
-    "source": "Unreal Engine"
-  },
-  {
-    "title": "NO LAW: Crafting a living, breathing cyber-noir world with UE5",
-    "link": "https://www.unrealengine.com/developer-interviews/no-law-crafting-a-living-breathing-cyber-noir-world-with-ue5",
-    "pubDate": "Tue, 03 Nov 2026 00:00:00 GMT",
-    "description": "Discover how Neon Giant used UE5 to craft NO LAW, a first-person cyber-noir immersive shooter with stunning detail and realism. The studio says this level of polish would have been impossible for a team of their size without Unreal Engine.",
     "source": "Unreal Engine"
   },
   {
