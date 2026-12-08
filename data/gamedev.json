@@ -1,5 +1,26 @@
 [
   {
+    "title": "Ubisoft developers sneak anti-AI message into new Rayman title",
+    "link": "https://www.gamedeveloper.com/pc/ubisoft-developers-sneak-anti-ai-message-into-new-rayman-title",
+    "pubDate": "Tue, 08 Dec 2026 19:16:10 GMT",
+    "description": "Rayman Legends: Retold features a hidden code to activate some lines of text that protest the use of AI in games over human developers.",
+    "source": "Game Developer"
+  },
+  {
+    "title": "Blizzard vet Rob Pardo's studio announces shutdown eleven days after game launch",
+    "link": "https://www.gamedeveloper.com/pc/blizzard-vet-rob-pardo-s-studio-announces-shutdown-eleven-days-after-game-launch",
+    "pubDate": "Tue, 08 Dec 2026 16:23:45 GMT",
+    "description": "Bonfire Studios has shut down after its debut game failed to make a splash, ending a 10-year run that started when Pardo left Blizzard to found the company.",
+    "source": "Game Developer"
+  },
+  {
+    "title": "How Unreal Engine helped this narrative designer build a strong portfolio piece",
+    "link": "https://www.gamedeveloper.com/programming/how-unreal-engine-helped-this-narrative-designer-build-a-strong-portfolio-piece",
+    "pubDate": "Tue, 08 Dec 2026 15:00:00 GMT",
+    "description": "A case study in how game writers can expand their Unreal Engine skillset.",
+    "source": "Game Developer"
+  },
+  {
     "title": "Developers using Godot Engine can now port to console without going through W4 Games",
     "link": "https://www.gamedeveloper.com/programming/godot-foundation-can-now-do-console-porting-without-going-through-w4",
     "pubDate": "Fri, 04 Dec 2026 18:09:10 GMT",
@@ -81,27 +102,6 @@
     "link": "https://www.gamedeveloper.com/pc/valve-cancels-february-2027-steam-next-fest-to-make-improvements",
     "pubDate": "Tue, 01 Dec 2026 16:01:14 GMT",
     "description": "Valve's problems with Steam overcrowding are pushing the company to cancel February's Steam Next-Fest as it explores solutions.",
-    "source": "Game Developer"
-  },
-  {
-    "title": "Behind DromEd and ShockEd: The tools that made Thief and System Shock",
-    "link": "https://www.gamedeveloper.com/programming/behind-dromed-and-shocked-the-tools-that-made-thief-and-system-shock",
-    "pubDate": "Tue, 01 Dec 2026 15:08:23 GMT",
-    "description": "Designer and programmer Marc LeBlanc explains the history of Looking Glass Studios' DromEd and ShockEd game engines.",
-    "source": "Game Developer"
-  },
-  {
-    "title": "Tencent-owned Yager files for insolvency after over a decade of tumultuous projects",
-    "link": "https://www.gamedeveloper.com/business/german-studio-yager-files-for-bankruptcy-after-a-quarter-century",
-    "pubDate": "Mon, 30 Nov 2026 19:15:00 GMT",
-    "description": "Despite active work and Tencent majority ownership, the studio filed for insolvency with German authorities.",
-    "source": "Game Developer"
-  },
-  {
-    "title": "Rockstar employees share thoughts on unsuccessful union recognition vote",
-    "link": "https://www.gamedeveloper.com/business/rockstar-employees-vote-against-union-recognition-with-arguments-on-both-sides",
-    "pubDate": "Mon, 30 Nov 2026 16:55:06 GMT",
-    "description": "Rockstar employees who voted “nay” on union recognition expressed frustration over IWGB statements about their employer.",
     "source": "Game Developer"
   },
   {
