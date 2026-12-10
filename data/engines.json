@@ -1,5 +1,47 @@
 [
   {
+    "title": "MetaHuman 5.9 Released!",
+    "link": "https://forums.unrealengine.com/t/metahuman-5-9-released/2880278",
+    "pubDate": "Thu, 10 Dec 2026 17:45:40 GMT",
+    "description": "We’re excited to announce that Unreal Engine 5.9 is now available, and it includes updates and improvements across MetaHuman tools. Download now on the Epic Games Launcher, GitHub, or our Linux page. MetaHuman 5.9 ma&hellip;",
+    "source": "Unreal Engine"
+  },
+  {
+    "title": "Unreal Engine 5.9 Released",
+    "link": "https://forums.unrealengine.com/t/unreal-engine-5-9-released/2880274",
+    "pubDate": "Thu, 10 Dec 2026 17:31:58 GMT",
+    "description": "5.9 brings more of your workflow into the editor. Automate tasks with expanded Python scripting, work with your preferred AI agent through Unreal Assistant and Unreal MCP, and generate assets in Unreal Canvas.",
+    "source": "Unreal Engine"
+  },
+  {
+    "title": "Godot 4.8 – Putting all the pieces together",
+    "link": "https://godotengine.org/article/godot-4-8-putting-all-the-pieces-together/",
+    "pubDate": "Thu, 10 Dec 2026 16:00:00 +0000",
+    "description": "Like any good jigsaw, the excitement of sharing Godot 4.8 is both in relishing the finished product as well as the joy of assembling the puzzle. All of these parts, and more, come together to make the complete picture of Godot 4.8.",
+    "source": "Godot Engine"
+  },
+  {
+    "title": "Unreal Engine 5.9 is now available",
+    "link": "https://www.unrealengine.com/news/unreal-engine-5-9-is-now-available",
+    "pubDate": "Thu, 10 Dec 2026 00:00:00 GMT",
+    "description": "5.9 brings AI agents into your workflow with Unreal Canvas, Unreal Assistant, and an expanded Unreal MCP, alongside new tools for animation, rendering, and more.",
+    "source": "Unreal Engine"
+  },
+  {
+    "title": "What’s changing in the Unreal Engine EULA with 5.9",
+    "link": "https://www.unrealengine.com/news/whats-changing-in-the-unreal-engine-eula-with-5-9",
+    "pubDate": "Thu, 10 Dec 2026 00:00:00 GMT",
+    "description": "5.9 ships with a new End User License Agreement (EULA). The update is aimed at making it easier to use Unreal Engine, modify it, and share changes.",
+    "source": "Unreal Engine"
+  },
+  {
+    "title": "How we shipped Unreal Engine 5.9 for the web with an agent swarm",
+    "link": "https://www.unrealengine.com/news/how-we-shipped-unreal-engine-5-9-for-the-web-with-an-agent-swarm",
+    "pubDate": "Wed, 09 Dec 2026 00:00:00 GMT",
+    "description": "Seven days from branch cut to launch: a small team of engineers, each running a fleet of Claude Code agents, brought Unreal Engine 5.9 to the browser on desktop and iPhone. Here’s what worked and what we’d change.",
+    "source": "Unreal Engine"
+  },
+  {
     "title": "Release candidate: Godot 4.8 RC 3",
     "link": "https://godotengine.org/article/release-candidate-godot-4-8-rc-3/",
     "pubDate": "Tue, 08 Dec 2026 12:00:00 +0000",
@@ -98,25 +140,11 @@
     "source": "Unreal Engine"
   },
   {
-    "title": "Say cheese! Recreating an iconic 2D art style with UE5 in Bluey’s Happy Snaps",
-    "link": "https://www.unrealengine.com/developer-interviews/say-cheese-recreating-an-iconic-2d-art-style-with-ue5-in-blueys-happy-snaps",
-    "pubDate": "Mon, 16 Nov 2026 00:00:00 GMT",
-    "description": "How did Gameloft Brisbane bring Bluey ’s iconic 2D world to life in 3D? Discover the Unreal Engine 5 animation tools and techniques that helped the team translate the popular kids’ TV show into a playful video game adventure for the whole family.",
-    "source": "Unreal Engine"
-  },
-  {
     "title": "JetBrains Renews its Platinum Sponsorship of the Godot Foundation",
     "link": "https://godotengine.org/article/partners_jetbrains_sponsorship_renewal_2027/",
     "pubDate": "Tue, 10 Nov 2026 12:00:00 +0000",
     "description": "We’re happy to share that JetBrains has renewed its Platinum sponsorship of the Godot Foundation for 2027. JetBrains first joined as a Platinum sponsor in August 2025. Alongside the sponsorship, JetBrains has kept expanding Godot support in JetBrains Rider. Over the past year, Rider has grown to cover GDScript, C#, and C++ GDExtensions in one IDE, and it’s free for non-commercial use, including hobby projects, learning, open-source, and content creation. Here’s what Rider brings to Godot developers: GDScript support: Code completion, Find Usages, the Rename refactoring, inspections, and a formatter. You can drag nodes from Scene Preview into a script to insert their paths or generate @onready and @export variables. Debugging and testing: Debug GDScript and C# from Rider, including specific scenes and tool scripts, and debug both languages at the same time in mixed projects. C# tests run with the Chickensoft GoDotTest runner. Native development: Build C++ GDExtensions with CMake, and inspect Godot’s native types in the debugger with godot-cpp.natvis on Linux and macOS. Addon development: Project templates for Godot games, assets, and editor plugins, ready for publishing on the Godot Asset Store. Coming in Rider 2026.3: Navigation from $Node and %UniqueNode references to scene nodes, Find Usages for signal connections made through Callable, and the Remote Scene tree and node inspector while debugging C#. These are available now in the Early Access Program. For the full overview, including how Mega Crit develops Slay the Spire 2 with Rider, read the JetBrains blog post: From GDScript to GDExtensions: One IDE for Your Godot Code. About JetBrains Rider and Godot JetBrains has been investing in Godot support for several years. Rider provides code insight and debugging for GDScript and C#, scene and resource navigation, and C++ tooling for GDExtensions and engine work. The official JetBrains Rider Integration addon in the Godot Asset Store connects Rider to the Godot…",
     "source": "Godot Engine"
-  },
-  {
-    "title": "Beyond the product page: Logitech G’s 360° Racing Studio",
-    "link": "https://www.unrealengine.com/spotlights/beyond-the-product-page-logitech-g-s-360-racing-studio",
-    "pubDate": "Tue, 10 Nov 2026 00:00:00 GMT",
-    "description": "Service Partner The New Face built Logitech G’s 360° Racing Studio, a sim racing showroom you can step into from the browser. See how they put it together with UE5’s Lumen, Nanite, Sequencer, and Pixel Streaming.",
-    "source": "Unreal Engine"
   },
   {
     "title": "Dev snapshot: Godot 4.8 beta 3",
@@ -145,33 +173,5 @@
     "pubDate": "Wed, 28 Oct 2026 12:00:00 +0000",
     "description": "XREAL AURA, the first optical see-through glasses on Android XR, is here and Godot is part of the launch lineup! Develop natively on spatial computing glasses Download the Godot editor and its companion app on the XREAL AURA, and develop, export, and publish spatial Godot games and apps natively on XREAL AURA. The Godot editor on XREAL AURA provides the features that you’d come to expect and love on desktop within a multi-window spatial workspace that goes with you. Download Godot editor on Google Play: Build spatial games and apps Godot continues the trend of being one of the lightest, most flexible, and best engines for XR development by delivering a plethora of new features to provide developers access to the newest Android XR capabilities available on XREAL AURA. This includes support for the new OpenXR Spatial Containers, which are system-managed volumes in which applications can display spatial content, similar to how traditional applications draw 2D content within windows on a desktop. On XREAL AURA, Godot spatial games and apps come alive right on your table, anchored exactly where you place it, with hand tracking and a low-latency spatial display that make every move feel natural. These new spatial capabilities lower the barrier of entry for developers to build new spatial games and apps, or port existing 3D games. Porting DOGWALK to XREAL AURA To showcase the new OpenXR Spatial Containers on XREAL AURA, and the ease through which developers can port their 3D games to Spatial Containers, the Godot Foundation in partnership with Blender Studio and W4 Games, is working on a spatial port of DOGWALK to XREAL AURA. This project builds on the ongoing collaboration between the Godot Foundation and W4 Games to expand Godot’s Android XR support. Working closely together, the teams have tackled the engineering challenges and optimizations involved in bringing the spatial version of DOGWALK to XREAL AURA in a relatively short time, and are now hard at work polishing…",
     "source": "Godot Engine"
-  },
-  {
-    "title": "Godot XR Community Game Jam VI",
-    "link": "https://godotengine.org/article/godot-xr-update-oct2026/",
-    "pubDate": "Sun, 25 Oct 2026 12:00:00 +0000",
-    "description": "The sixth Godot XR Community Game Jam ran from 21 September 2026 until 5 October 2026. We had 85 participants join, who submitted 28 games. Down from 98 participants but up from 22 games last jam. The quality of the entries however has risen sharply. The theme of this game jam was “Adrift”. The whole top 10 is worth checking out and even beyond are some real gems, but as always we’re counting down the top 5: No 5. Balloon Dino Death Dome by Kimau This entry has you take control of a balloon where you physically need to pull on levers to control the balloon. Well, for as far as you have control because for the most part, different air currents take over. Those air currents are brilliantly visualised and animated with tiny particles. A cannon mounted on the balloon has you shooting targets to score points. No 4. Tether Charge Express VR by UltraGravityLabs This entry has you trying to stay in front of a storm. Through a unique control mechanism, you control a drone on the end of a tether that gathers electricity from the storm to power your craft. It becomes a balancing act between collecting energy, evading the storm, and recharging your craft. No 3. Build a Lighthouse VR by Bauxite This entry is a very impressive physics-based tower stacking game. You find yourself on a little island in the middle of an ocean, with all sorts of flotsam drifting ashore. As you do, you pick up the flotsam, and try and build the highest tower. The physics interaction in this game is sublime; it is a real challenge building a tower where every new piece can upset the balance. This is hours of fun! No 2. Balloons Adrift VR by simenhs This deceptively simple entry has you shooting balloons out of the air. Gunplay in VR is always satisfying but what sets this apart is that at the start of the game, you only get a few seconds to shoot. With each balloon successfully popped, you get a few dollars to spend. After each round, you can buy upgrades, be it additional time, more dollars per…",
-    "source": "Godot Engine"
-  },
-  {
-    "title": "Unreal Engine 5.8 is now available",
-    "link": "https://www.unrealengine.com/news/unreal-engine-5-8-is-now-available",
-    "pubDate": "Tue, 23 Jun 2026 00:00:00 GMT",
-    "description": "Build bigger, better, more differentiated worlds in less time; easily populate them with high-fidelity animated characters and custom vegetation; and light and render them at the speed and quality your audiences demand.",
-    "source": "Unreal Engine"
-  },
-  {
-    "title": "The road to Unreal Engine 6",
-    "link": "https://www.unrealengine.com/news/the-road-to-ue-6",
-    "pubDate": "Mon, 22 Jun 2026 00:00:00 GMT",
-    "description": "We have started the road to UE6, where Unreal Engine and UEFN will come together into a single, unified engine. Read more about our vision, transition plans, and timeline.",
-    "source": "Unreal Engine"
-  },
-  {
-    "title": "State of Unreal 2026: Top news from the show",
-    "link": "https://www.unrealengine.com/news/state-of-unreal-2026-top-news-from-the-show",
-    "pubDate": "Wed, 17 Jun 2026 00:00:00 GMT",
-    "description": "At State of Unreal 2026, we shared our vision for Unreal Engine 6, released Unreal Engine 5.8, open-sourced the next-generation version control system Lore, highlighted UEFN’s growing developer ecosystem, and previewed improvements to the Epic Games Store. Learn more here.",
-    "source": "Unreal Engine"
   }
 ]
