@@ -1,5 +1,33 @@
 [
   {
+    "title": "'If you’re a minority or a woman, they've got chainsaws out' Saros lead actor says harassment may halt his work in games",
+    "link": "https://www.gamedeveloper.com/console/saros-actor-rahul-kohli-suggests-he-may-never-act-in-video-games-again-if-you-re-a-minority-or-a-woman-they-ve-got-chainsaws-out-",
+    "pubDate": "Tue, 15 Dec 2026 19:10:07 GMT",
+    "description": "Actor Rahul Kohli states that the community response to his casting in Housemarque's latest title has made him reconsider acting in video games.",
+    "source": "Game Developer"
+  },
+  {
+    "title": "Obituary: Game accessibility advocate Thomas Westin passes away",
+    "link": "https://www.gamedeveloper.com/design/obituary-game-accessibility-advocate-thomas-westin-passes-away",
+    "pubDate": "Tue, 15 Dec 2026 18:28:46 GMT",
+    "description": "Westin, a co-founder of the IGDA's Game Accessibility Special Interest Group, was a notable champion for accessibility in the game industry.",
+    "source": "Game Developer"
+  },
+  {
+    "title": "007 First Light reaches over 5 million copies sold",
+    "link": "https://www.gamedeveloper.com/business/007-first-light-reaches-over-5-million-copies-sold",
+    "pubDate": "Tue, 15 Dec 2026 16:31:00 GMT",
+    "description": "IO Interactive's James Bond title hits a major milestone before the end of the year.",
+    "source": "Game Developer"
+  },
+  {
+    "title": "Opinion: Why it's hard to estimate Grand Theft Auto VI's budget",
+    "link": "https://www.gamedeveloper.com/business/opinion-why-it-s-hard-to-estimate-the-budget-of-grand-theft-auto-vi",
+    "pubDate": "Tue, 15 Dec 2026 15:11:02 GMT",
+    "description": "What can we learn even though Rockstar's financial reports cloak many of Grand Theft Auto VI's actual development costs, and what info is hidden in plain sight?",
+    "source": "Game Developer"
+  },
+  {
     "title": "Power Rangers: Battle for the Grid developer nWay is shutting down",
     "link": "https://www.gamedeveloper.com/business/power-rangers-battle-for-the-grid-developer-nway-shutting-down",
     "pubDate": "Mon, 14 Dec 2026 16:31:00 GMT",
@@ -74,34 +102,6 @@
     "link": "https://www.gamedeveloper.com/extended-reality/camouflaj-rises-from-the-ashes-after-near-shutdown-at-meta",
     "pubDate": "Tue, 08 Dec 2026 19:25:48 GMT",
     "description": "'I just felt like we had unfinished business.'",
-    "source": "Game Developer"
-  },
-  {
-    "title": "Ubisoft developers sneak anti-AI message into new Rayman title",
-    "link": "https://www.gamedeveloper.com/pc/ubisoft-developers-sneak-anti-ai-message-into-new-rayman-title",
-    "pubDate": "Tue, 08 Dec 2026 19:16:10 GMT",
-    "description": "Rayman Legends: Retold features a hidden code to activate some lines of text that protest the use of AI in games over human developers.",
-    "source": "Game Developer"
-  },
-  {
-    "title": "Blizzard vet Rob Pardo's studio announces shutdown eleven days after game launch",
-    "link": "https://www.gamedeveloper.com/pc/blizzard-vet-rob-pardo-s-studio-announces-shutdown-eleven-days-after-game-launch",
-    "pubDate": "Tue, 08 Dec 2026 16:23:45 GMT",
-    "description": "Bonfire Studios has shut down after its debut game failed to make a splash, ending a 10-year run that started when Pardo left Blizzard to found the company.",
-    "source": "Game Developer"
-  },
-  {
-    "title": "How Unreal Engine helped this narrative designer build a strong portfolio piece",
-    "link": "https://www.gamedeveloper.com/programming/how-unreal-engine-helped-this-narrative-designer-build-a-strong-portfolio-piece",
-    "pubDate": "Tue, 08 Dec 2026 15:00:00 GMT",
-    "description": "A case study in how game writers can expand their Unreal Engine skillset.",
-    "source": "Game Developer"
-  },
-  {
-    "title": "Developers using Godot Engine can now port to console without going through W4 Games",
-    "link": "https://www.gamedeveloper.com/programming/godot-foundation-can-now-do-console-porting-without-going-through-w4",
-    "pubDate": "Fri, 04 Dec 2026 18:09:10 GMT",
-    "description": "W4 Games has donated its console porting technology to the Godot Foundation, which will make its console porting tools available for free.",
     "source": "Game Developer"
   },
   {
