@@ -1,5 +1,12 @@
 [
   {
+    "title": "Unreal Fest Returns to Seattle in June 2027: Call for Proposals Now Open",
+    "link": "https://www.unrealengine.com/events/apply-to-present-at-unreal-fest-seattle-2027",
+    "pubDate": "Thu, 17 Dec 2026 00:00:00 GMT",
+    "description": "Call for Proposals for Unreal Fest Seattle 2027 is now open. Interested in presenting a session at the event? Apply today and join us in the Emerald City for our flagship Unreal Fest of 2027.",
+    "source": "Unreal Engine"
+  },
+  {
     "title": "Learn face rigging in Unreal Engine with the Face Rig Workshop",
     "link": "https://www.unrealengine.com/learning/learn-face-rigging-in-unreal-engine-with-the-face-rig-workshop",
     "pubDate": "Tue, 15 Dec 2026 00:00:00 GMT",
@@ -110,13 +117,6 @@
     "pubDate": "Tue, 24 Nov 2026 12:00:00 +0000",
     "description": "Not even a full week after 4.8 beta 4, our team has already resolved all remaining release blockers! While there’s a very real temptation on our end to jump straight into the Release Candidate stage, we wanted to play things as safe as possible by getting out one last beta snapshot beforehand. With that in mind, we encourage everyone to try their hand at our last (probably) development snapshot of the 4.8 release cycle: Godot 4.8 beta 5. Please consider supporting the project financially, if you are able. Godot is maintained by the efforts of volunteers and a small team of paid contributors. Your donations go towards sponsoring their work and ensuring they can dedicate their undivided attention to the needs of the project. Jump to the Downloads section, and give it a spin right now, or continue reading to learn more about improvements in this release. You can also try the Web editor, the XR editor, or the Android editor for this release. If you are interested in the latter, please request to join our testing group to get access to pre-release builds. The cover illustration is from just volleyball, a multiplayer volleyball game with unique yet intuitive controls, multiple ways to play (1v1, 2v2, 6v6), and deep player expression. You can buy the game on Steam, and check out the developers on YouTube and Discord! Highlights For an overview of what’s new overall in Godot 4.8, have a look at the highlights for 4.8 beta 1, which cover a lot of the changes. This blog post only covers the changes between beta 4 and beta 5. This section covers the most relevant changes made since the beta 4 snapshot, which are largely regression fixes: 2D: Fix: CanvasLayer editor workspace not switching ( GH-115981 ). 3D: Fix Trail3D updates when process disabled ( GH-125732 ). Audio: Reduce the input (microphone) latency on PulseAudio to same as output latency ( GH-125333 ). C#: Register C# translation plugin as standard to avoid overriding user plugins ( GH-123781 ). Editor: Fix Find in…",
     "source": "Godot Engine"
-  },
-  {
-    "title": "Over 25 Unreal Engine games nominated at The Game Awards 2026",
-    "link": "https://www.unrealengine.com/news/over-25-unreal-engine-games-nominated-at-the-game-awards-2026",
-    "pubDate": "Mon, 23 Nov 2026 00:00:00 GMT",
-    "description": "The Game Awards is returning to Los Angeles, and more than 25 Unreal Engine games have earned nods. Take a look at the nominated games built with Unreal Engine, from Phantom Blade Zero to Meccha Chameleon.",
-    "source": "Unreal Engine"
   },
   {
     "title": "An update on Blueprints and the path to UE6",
