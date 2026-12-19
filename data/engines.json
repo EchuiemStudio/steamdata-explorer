@@ -1,5 +1,19 @@
 [
   {
+    "title": "December Epic learning content: Unreal Canvas, Gaussian splats, and more",
+    "link": "https://www.unrealengine.com/learning/december-epic-learning-content-unreal-canvas-gaussian-splats-and-more",
+    "pubDate": "Fri, 18 Dec 2026 00:00:00 GMT",
+    "description": "The holidays are almost here, so we’re handing out a few gifts early. Explore Unreal Canvas and WebAssembly in UE 5.9, compare Verse and Blueprint, build massive open worlds, try Gaussian splats, and more in this month’s free learning content.",
+    "source": "Unreal Engine"
+  },
+  {
+    "title": "On, Dasher! Inside Brown Bag Films’ all-in Unreal Engine pipeline",
+    "link": "https://www.unrealengine.com/spotlights/on-dasher-inside-brown-bag-films-all-in-unreal-engine-pipeline",
+    "pubDate": "Fri, 18 Dec 2026 00:00:00 GMT",
+    "description": "Brown Bag Films made Dasher, its holiday special for Disney Junior and Disney+, entirely in Unreal Engine, keyframe animation included. Find out how moving to a real-time pipeline affected reviews, collaboration, and creative experimentation.",
+    "source": "Unreal Engine"
+  },
+  {
     "title": "Unreal Fest Returns to Seattle in June 2027: Call for Proposals Now Open",
     "link": "https://www.unrealengine.com/events/apply-to-present-at-unreal-fest-seattle-2027",
     "pubDate": "Thu, 17 Dec 2026 00:00:00 GMT",
@@ -84,25 +98,11 @@
     "source": "Godot Engine"
   },
   {
-    "title": "UEFN for Unreal Engine developers: your UE skills, a whole new audience",
-    "link": "https://www.unrealengine.com/news/uefn-for-unreal-engine-developers-your-ue-skills-a-whole-new-audience",
-    "pubDate": "Thu, 03 Dec 2026 00:00:00 GMT",
-    "description": "Small teams are reaching Fortnite’s audience of millions of connected players with tools you already use. Here’s what’s changed in UEFN, and how it sets you up for Unreal Engine 6.",
-    "source": "Unreal Engine"
-  },
-  {
     "title": "Godot for Apple Vision Pro",
     "link": "https://godotengine.org/article/godot-apple-vision-pro/",
     "pubDate": "Tue, 01 Dec 2026 12:00:00 +0000",
     "description": "Starting with Godot 4.8, projects built with Godot’s XR platform run natively on Apple Vision Pro (both M2 and M5). Whether you are porting an existing project or starting a new one, you can make the most of Apple Vision Pro with Godot. Immersive games Godot XR projects that use the Mobile renderer can run as immersive apps on visionOS. Godot supports all the immersion styles of visionOS: full, mixed, and progressive. If you are not yet familiar with visionOS, you can learn more about the design of Immersive experiences on Apple Vision Pro. For more information about bringing your existing XR project to visionOS, see Exporting for visionOS. Godot in a volume, alongside other apps You can also present Godot games in a visionOS volume with the GodotRealityKit plug-in. On visionOS, volumetric windows allow your game to run alongside other apps in the shared-space. You can port games such as DOGWALK from Blender Studios, rendering here using GodotRealityKit. You can get started with GodotRealityKit on GitHub apple/plugins-for-godot. You can also try the DOGWALK project, modified to use GodotRealityKit. The PHASE plugin also gives you immersive audio on visionOS and other Apple platforms. Choose your renderer You have the choice between two rendering modes with Godot on visionOS: rendering with Godot’s Mobile renderer rendering with visionOS’ RealityKit The table in the GodotRealityKit documentation can help you decide which mode to use. And don’t worry, you can always change mode during development; in either case, your game is running in the same Godot engine. Rendering with Godot on visionOS is already included in Godot 4.8 and does not require any addon. Choose your input You can pick the input that best fits your game, on Apple Vision Pro: Look, tap, and drag with spatial events Godot supports spatial events, the standard input method on visionOS: look at an object and pinch or drag. It works great for UI interactions and puzzle games. PlayStation VR2 Sense…",
     "source": "Godot Engine"
-  },
-  {
-    "title": "November Epic learning content: AI workflows, stylized MetaHumans, Mover, and more",
-    "link": "https://www.unrealengine.com/learning/november-epic-learning-content-ai-workflows-stylized-metahumans-mover-and-more",
-    "pubDate": "Mon, 30 Nov 2026 00:00:00 GMT",
-    "description": "Take a look at this month’s fresh batch of free Unreal Engine learning content! Sharpen your skills with tutorials covering AI workflows, stylized MetaHumans, parkour gameplay, MegaLights, and more.",
-    "source": "Unreal Engine"
   },
   {
     "title": "Release candidate: Godot 4.8 RC 1",
